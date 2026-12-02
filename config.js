@@ -1,3 +1,3 @@
-// This topic is public: anyone who can access the page can read and post.
-window.CHAT_TOPIC = "photo-club-773e7ca97d224c96b19508e7f154dcd6";
+// Anyone who knows this topic can read and publish messages.
+window.CHAT_TOPIC = "photo-club-4228cb5afba9b560a909b14a4ca3469d2fe8";
 window.NTFY_SERVER_URL = "https://ntfy.sh";

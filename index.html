@@ -104,7 +104,7 @@
   <body>
     <img src="./photos/dji-drone.jpeg" height="1000" width="500">
     <!--- just a placeholder for now --->
-    <button id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-window" aria-label="Open public chat">
+    <button id="chat-toggle" type="button" aria-expanded="false" aria-controls="chat-window" aria-label="Open admin chat">
       <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/>
       </svg>
@@ -114,8 +114,13 @@
         <h2 id="chat-title">Photography Club Chat</h2>
         <button id="chat-close" type="button" aria-label="Close chat">&times;</button>
       </header>
-      <p id="status" role="status" aria-live="polite">Connect to the public chat to join.</p>
-      <div id="chat-panel">
+      <p id="status" role="status" aria-live="polite">Enter the password to open chat.</p>
+      <form id="login-form">
+        <label for="password">Chat password</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Open chat</button>
+      </form>
+      <div id="chat-panel" hidden>
         <ul id="messages" aria-live="polite" aria-label="Chat messages"></ul>
         <form id="message-form">
           <label for="name">Name</label>

@@ -1,16 +1,15 @@
 # Website-for-photography-club
-developing a website for a photography club
 
-## GitHub Pages chat
+The site and its chat run as static files on GitHub Pages; no separate server
+or hosting account is needed. The chat bubble asks for a password before
+showing messages and subscribing to the chat.
 
-The site is static and can be deployed from the repository root with GitHub
-Pages. Its floating chat button uses the public `ntfy.sh` relay directly, so
-there is no server to deploy and neither the site owner nor visitors need
-accounts. The chat topic and every message are public; anyone who can view the
-page can inspect the topic, read messages, and post. Do not use it for private
-or admin-only conversations.
+The password is Base64-encoded in `main.js` as a casual deterrent for regular
+visitors. This is not real security: anyone can inspect the public JavaScript,
+decode the password, or bypass the browser check. The chat uses the public
+`ntfy.sh` relay, and its topic is visible in `config.js`, so anyone who finds
+the topic can read or publish messages directly. Do not use this chat for
+private or sensitive content.
 
-The topic is configured in `config.js`. If you change it, use a unique value
-containing only letters, numbers, underscores, and hyphens. Topic uniqueness
-prevents collisions; it is not access control. The relay may cache messages
-temporarily, so chat history is not permanent.
+Enable GitHub Pages for the repository root to publish the site. Messages are
+cached temporarily by the relay.
